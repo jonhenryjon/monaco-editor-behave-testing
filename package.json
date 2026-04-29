@@ -1,0 +1,27 @@
+{
+  "name": "bootstrap-4.0.0-modal",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node ./node_modules/webpack/bin/webpack.js --progress ",
+    "start": "webpack serve --open",
+    "development": "webpack serve --mode development",
+    "test:bdd": "python3 -m behave"
+  },
+  "dependencies": {
+    "monaco-editor": "0.52.2"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "clean-webpack-plugin": "^4.0.0",
+    "css-loader": "^7.1.2",
+    "file-loader": "^6.2.0",
+    "html-webpack-plugin": "^5.6.3",
+    "monaco-editor-webpack-plugin": "^7.1.0",
+    "style-loader": "^4.0.0",
+    "terser-webpack-plugin": "^5.3.11",
+    "webpack": "^5.97.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.0",
+    "webpack-plugin": "^1.0.5"
+  }
+}
